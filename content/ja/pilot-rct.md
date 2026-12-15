@@ -9,6 +9,8 @@ lang: ja
 
 この研究は、名古屋大学医学部・大学院医学系研究科 生命倫理審査委員会の承認を受け、研究機関の長の許可を得て実施します。
 
+試験登録：ClinicalTrials.gov [NCT07997041](https://clinicaltrials.gov/study/NCT07997041)
+
 ## 参加していただける方
 
 - 18歳以上の方
