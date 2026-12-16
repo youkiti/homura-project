@@ -22,7 +22,8 @@ a:focus-visible, table:focus-visible { outline: 3px solid #bb4a2a; outline-offse
   flex-wrap: wrap;
   gap: 1rem 2rem;
 }
-.brand { color: #922f1b; font-size: 1.6rem; font-weight: 800; letter-spacing: 0.08em; text-decoration: none; }
+.brand { display: inline-flex; align-items: center; gap: 0.4rem; color: #1f2f46; line-height: 1.2; font-size: 1.6rem; font-weight: 800; letter-spacing: 0.08em; text-decoration: none; }
+.brand img { margin-inline: -0.35rem -0.2rem; }
 nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
 nav a[aria-current="page"] { font-weight: 700; text-decoration-thickness: 2px; }
 .language-switch { margin-inline-start: auto; }
@@ -43,6 +44,10 @@ td:last-child { min-width: 17rem; }
 .site-footer { max-width: 72rem; margin-inline: auto; padding: 1.5rem; border-top: 1px solid #d8dfe4; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font-size: 0.9rem; }
 .skip-link { position: absolute; inset-inline-start: 1rem; top: -6rem; background: #fff; padding: 0.6rem 1rem; z-index: 1; }
 .skip-link:focus { top: 0.5rem; }
+@media (max-width: 40rem) {
+  .brand { font-size: 1.2rem; letter-spacing: 0.04em; }
+  .brand img { width: 40px; height: 40px; }
+}
 @media (max-width: 36rem) {
   .header-inner { gap: 0.75rem 1rem; }
   nav { order: 3; width: 100%; }
