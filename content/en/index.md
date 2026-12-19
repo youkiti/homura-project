@@ -11,7 +11,7 @@ Every stage of a systematic review (search design, screening, data extraction) n
 
 ## The project at a glance
 
-<ol class="steps">
+<ol class="steps" role="list">
   <li>
     <strong>1. Build the tools</strong>
     <p>We develop tools that support search design, screening, data extraction and other stages.</p>
@@ -37,9 +37,9 @@ Every stage of a systematic review (search design, screening, data extraction) n
     <h3>Buying systematic review data</h3>
     <p>We buy records of past systematic reviews from researchers. They become the benchmark that measures how the tools perform.</p>
     <dl>
-      <dt>Eligible</dt><dd>Published reviews with complete records from protocol to data extraction</dd>
+      <dt>Eligible</dt><dd>Published reviews completed before 7 September 2026 (other conditions apply)</dd>
       <dt>Payment</dt><dd>JPY 15,000 per review (up to 100 reviews in total)</dd>
-      <dt>Release</dt><dd>Screening and extraction data planned for release under CC BY 4.0</dd>
+      <dt>Release</dt><dd>Protocols and screening, extraction and risk of bias data planned for release under CC BY 4.0</dd>
     </dl>
     <p class="card-link"><a href="sr-data/">See the conditions and how to apply</a></p>
   </section>

@@ -25,5 +25,5 @@ The recruitment notice was published in Japanese only. [Read the Japanese page](
 
 ## Contact
 
-Noriko Suzuki, HOMURA project office (Center for Medical Education, Nagoya University)
+Noriko Suzuki, trial office (Center for Postgraduate Clinical Training and Career Development, Nagoya University Hospital)
 suzuki.noriko.s2@f.mail.nagoya-u.ac.jp
