@@ -64,9 +64,22 @@ Every stage of a systematic review (search design, screening, data extraction) n
 | Search design | [SR Query Builder](https://github.com/youkiti/sr-query-builder-plugin) |
 | Title and abstract screening | [TiAb Review](https://github.com/youkiti/tiab-review-plugin) |
 | Data extraction | [SR Data Extraction](https://youkiti.github.io/sr-data-extraction-plugin/) |
-| PRISMA 2020 check | [PRISMA Checker](https://chatgpt.com/g/g-690d3c3487988191ac6a4870545c4bd3-prisma-checker-gpts) (runs on ChatGPT) |
+| PRISMA 2020 check | [PRISMA Checker](https://github.com/youkiti/PRISMA-AI-Share/blob/main/prompts/prisma_checker_prompt.md) (a prompt to paste into an AI assistant) |
 
 The first three tools are open source.
+
+### How to use PRISMA Checker
+
+The GPTs version on ChatGPT is no longer available. Paste the public prompt into an AI assistant such as ChatGPT, Claude, or Gemini instead.
+
+1. Open the [prompt page](https://github.com/youkiti/PRISMA-AI-Share/blob/main/prompts/prisma_checker_prompt.md) and copy everything in the box under "Prompt".
+2. Start a new chat in your AI assistant, paste the prompt, and send it.
+3. In your next message, write `TARGET: main` on the first line, then paste the full text of the review. You can attach the PDF instead if your assistant accepts files.
+4. The assistant returns a table with a yes / no decision and a short reason for each PRISMA 2020 item.
+
+Check the abstract separately. Write `TARGET: abstract` on the first line and paste the abstract only.
+
+Treat every decision as a suggestion and verify it yourself. Before you paste an unpublished manuscript, check how your AI assistant handles your data.
 
 ## News
 
