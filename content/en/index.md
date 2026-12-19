@@ -62,7 +62,7 @@ Every stage of a systematic review (search design, screening, data extraction) n
 | Stage | Tool | Code and paper |
 | --- | --- | --- |
 | Search design | [SR Query Builder](https://youkiti.github.io/sr-query-builder-plugin/) | [GitHub](https://github.com/youkiti/sr-query-builder-plugin) |
-| Title and abstract screening | [TiAb Review](https://youkiti.github.io/tiab-review-plugin/) | [GitHub](https://github.com/youkiti/tiab-review-plugin) |
+| Title and abstract screening | [TiAb Review](https://youkiti.github.io/tiab-review-plugin/) | [GitHub](https://github.com/youkiti/tiab-review-plugin), [Paper](https://doi.org/10.48550/arXiv.2604.08602) |
 | Data extraction | [SR Data Extraction](https://youkiti.github.io/sr-data-extraction-plugin/) | [GitHub](https://github.com/youkiti/sr-data-extraction-plugin), [Paper](https://doi.org/10.48550/arXiv.2612.27714) |
 | PRISMA 2020 check | [PRISMA Checker](https://github.com/youkiti/PRISMA-AI-Share/blob/main/prompts/prisma_checker_prompt.md) (a prompt to paste into an AI assistant) | [GitHub](https://github.com/youkiti/PRISMA-AI-Share), [Paper](https://doi.org/10.1016/j.ijmedinf.2026.106561) |
 

@@ -62,7 +62,7 @@ lang: ja
 | 工程 | ツール | コード・論文 |
 | --- | --- | --- |
 | 検索式の設計 | [SR Query Builder](https://youkiti.github.io/sr-query-builder-plugin/) | [GitHub](https://github.com/youkiti/sr-query-builder-plugin) |
-| タイトル・抄録スクリーニング | [TiAb Review](https://youkiti.github.io/tiab-review-plugin/) | [GitHub](https://github.com/youkiti/tiab-review-plugin) |
+| タイトル・抄録スクリーニング | [TiAb Review](https://youkiti.github.io/tiab-review-plugin/) | [GitHub](https://github.com/youkiti/tiab-review-plugin)、[論文](https://doi.org/10.48550/arXiv.2604.08602) |
 | データ抽出 | [SR Data Extraction](https://youkiti.github.io/sr-data-extraction-plugin/) | [GitHub](https://github.com/youkiti/sr-data-extraction-plugin)、[論文](https://doi.org/10.48550/arXiv.2612.27714) |
 | PRISMA 2020 のチェック | [PRISMA Checker](https://github.com/youkiti/PRISMA-AI-Share/blob/main/prompts/prisma_checker_prompt.md)（AIに貼って使うプロンプト） | [GitHub](https://github.com/youkiti/PRISMA-AI-Share)、[論文](https://doi.org/10.1016/j.ijmedinf.2026.106561) |
 
