@@ -24,7 +24,7 @@ Every stage of a systematic review (search design, screening, data extraction) n
   </li>
   <li>
     <strong>3. Test with reviewers</strong>
-    <p>We test the tools in a randomized controlled trial with people who conduct systematic reviews.</p>
+    <p>We test the tools in a randomized controlled trial with people who conduct systematic reviews. We then add the trial data to create a new benchmark.</p>
     <p><a href="pilot-rct/">Pilot RCT</a></p>
   </li>
 </ol>
