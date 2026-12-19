@@ -5,9 +5,9 @@ lang: en
 
 <p class="lead-name">Human-Overseen Models for Unified Review Automation</p>
 
-# Systematic reviews supported by AI and checked by humans
+# Save time, but don't lower the bar.
 
-Every stage of a systematic review (search design, screening, data extraction) needs specialist training and many hours of work. The HOMURA project uses large language models to help people without that training start a sound systematic review. We do not hand the review over to AI. We make visible where AI was used and what humans checked.
+Every stage of a systematic review (search design, screening, data extraction) needs specialist training and many hours of work. The HOMURA project is developing a way to conduct systematic reviews with large language models while humans check the work.
 
 ## The project at a glance
 
@@ -24,7 +24,7 @@ Every stage of a systematic review (search design, screening, data extraction) n
   </li>
   <li>
     <strong>3. Test with reviewers</strong>
-    <p>We test the tools in a randomized controlled trial with people who conduct systematic reviews.</p>
+    <p>We test the tools in a randomized controlled trial with people who conduct systematic reviews. We then add the trial data to create a new benchmark.</p>
     <p><a href="pilot-rct/">Pilot RCT</a></p>
   </li>
 </ol>
