@@ -31,6 +31,7 @@ try {
   const required = [
     'index.html', 'sr-data/index.html', 'sr-data/faq/index.html',
     'sr-data/contract/2026-11-10/index.html', 'en/index.html', 'en/sr-data/index.html',
+    'pilot-rct/index.html', 'en/pilot-rct/index.html',
   ];
   for (const name of required) {
     if (!existing.has(name)) errors.push(`Missing page: ${name}`);
