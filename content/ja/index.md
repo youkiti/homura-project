@@ -59,12 +59,12 @@ lang: ja
 
 <h2 id="tools">ツール</h2>
 
-| 工程 | ツール |
-| --- | --- |
-| 検索式の設計 | [SR Query Builder](https://github.com/youkiti/sr-query-builder-plugin) |
-| タイトル・抄録スクリーニング | [TiAb Review](https://github.com/youkiti/tiab-review-plugin) |
-| データ抽出 | [SR Data Extraction](https://youkiti.github.io/sr-data-extraction-plugin/) |
-| PRISMA 2020 のチェック | [PRISMA Checker](https://github.com/youkiti/PRISMA-AI-Share/blob/main/prompts/prisma_checker_prompt.md)（AIに貼って使うプロンプト） |
+| 工程 | ツール | コード・論文 |
+| --- | --- | --- |
+| 検索式の設計 | [SR Query Builder](https://youkiti.github.io/sr-query-builder-plugin/) | [GitHub](https://github.com/youkiti/sr-query-builder-plugin) |
+| タイトル・抄録スクリーニング | [TiAb Review](https://youkiti.github.io/tiab-review-plugin/) | [GitHub](https://github.com/youkiti/tiab-review-plugin) |
+| データ抽出 | [SR Data Extraction](https://youkiti.github.io/sr-data-extraction-plugin/) | [GitHub](https://github.com/youkiti/sr-data-extraction-plugin)、[論文](https://doi.org/10.48550/arXiv.2612.27714) |
+| PRISMA 2020 のチェック | [PRISMA Checker](https://github.com/youkiti/PRISMA-AI-Share/blob/main/prompts/prisma_checker_prompt.md)（AIに貼って使うプロンプト） | [GitHub](https://github.com/youkiti/PRISMA-AI-Share)、[論文](https://doi.org/10.1016/j.ijmedinf.2026.106561) |
 
 上の3つは、オープンソースで開発しています。
 
@@ -84,6 +84,7 @@ ChatGPT の GPTs 版は終了しました。いまは、公開しているプロ
 ## お知らせ
 
 - 2026-12-18　[パイロットRCTの研究参加者の応募を締め切りました](pilot-rct/)
+- 2026-12-17　[SR Data Extraction の論文を arXiv で公開しました](https://doi.org/10.48550/arXiv.2612.27714)
 - 2026-12-16　パイロットRCTの研究参加者の募集を始めました
 - {{DATE}}　[SRデータの募集を始めました](sr-data/)
 

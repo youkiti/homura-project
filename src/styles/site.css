@@ -76,5 +76,7 @@ main.home { max-width: 64rem; }
   .card dl { grid-template-columns: 1fr; }
   .card dd + dt { margin-top: 0.5rem; }
   .home th, .home td, .pilot th, .pilot td { min-width: 0; padding: 0.5rem; }
+  .home th, .home td { padding-inline: 0.35rem; font-size: 0.85rem; hyphens: auto; }
+  .home td:last-child a { white-space: nowrap; }
   .pilot td:first-child { min-width: 7rem; }
 }
