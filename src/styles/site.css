@@ -44,6 +44,27 @@ td:last-child { min-width: 17rem; }
 .site-footer { max-width: 72rem; margin-inline: auto; padding: 1.5rem; border-top: 1px solid #d8dfe4; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font-size: 0.9rem; }
 .skip-link { position: absolute; inset-inline-start: 1rem; top: -6rem; background: #fff; padding: 0.6rem 1rem; z-index: 1; }
 .skip-link:focus { top: 0.5rem; }
+main.home { max-width: 64rem; }
+.home > article > p { max-width: 46rem; }
+.lead-name { color: #ad3e25; font-weight: 700; margin: 0 0 0.4rem; }
+.steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.steps li { min-width: 0; margin: 0; background: #edf2f6; border-top: 4px solid #1f2f46; padding: 1rem 1.2rem; }
+.steps strong { display: block; font-size: 1.1rem; color: #182e3c; }
+.steps p { margin: 0.4rem 0 0; font-size: 0.95rem; line-height: 1.7; }
+.steps a, .card-link { font-weight: 700; }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.card { min-width: 0; display: flex; flex-direction: column; border: 1px solid #cbd5dd; border-top: 5px solid #ad3e25; padding: 1.2rem 1.4rem; }
+.card h3 { margin: 0.6rem 0 0.3rem; font-size: 1.25rem; }
+.card p { margin: 0.4rem 0; }
+.badge { align-self: flex-start; font-size: 0.85rem; font-weight: 700; padding: 0.1rem 0.7rem; border: 1px solid #aebbc5; background: #edf2f6; color: #33475a; }
+.badge-open { border-color: #d69374; background: #fff2e8; color: #8a2f1a; }
+.card dl { display: grid; grid-template-columns: minmax(6rem, max-content) 1fr; gap: 0.25rem 0.8rem; margin: 0.6rem 0 1rem; font-size: 0.95rem; line-height: 1.7; }
+.card dt { font-weight: 700; }
+.card dd { min-width: 0; margin: 0; }
+.card .card-link { margin-top: auto; }
+@media (max-width: 48rem) {
+  .steps, .cards { grid-template-columns: 1fr; }
+}
 @media (max-width: 40rem) {
   .brand { font-size: 1.2rem; letter-spacing: 0.04em; }
   .brand img { width: 40px; height: 40px; }
@@ -52,4 +73,8 @@ td:last-child { min-width: 17rem; }
   .header-inner { gap: 0.75rem 1rem; }
   nav { order: 3; width: 100%; }
   main { margin-top: 2rem; }
+  .card dl { grid-template-columns: 1fr; }
+  .card dd + dt { margin-top: 0.5rem; }
+  .home th, .home td, .pilot th, .pilot td { min-width: 0; padding: 0.5rem; }
+  .pilot td:first-child { min-width: 7rem; }
 }
