@@ -64,9 +64,22 @@ lang: ja
 | 検索式の設計 | [SR Query Builder](https://github.com/youkiti/sr-query-builder-plugin) |
 | タイトル・抄録スクリーニング | [TiAb Review](https://github.com/youkiti/tiab-review-plugin) |
 | データ抽出 | [SR Data Extraction](https://youkiti.github.io/sr-data-extraction-plugin/) |
-| PRISMA 2020 のチェック | [PRISMA Checker](https://chatgpt.com/g/g-690d3c3487988191ac6a4870545c4bd3-prisma-checker-gpts)（ChatGPT 上で動きます） |
+| PRISMA 2020 のチェック | [PRISMA Checker](https://github.com/youkiti/PRISMA-AI-Share/blob/main/prompts/prisma_checker_prompt.md)（AIに貼って使うプロンプト） |
 
 上の3つは、オープンソースで開発しています。
+
+### PRISMA Checker の使い方
+
+ChatGPT の GPTs 版は終了しました。いまは、公開しているプロンプトを、ChatGPT、Claude、Gemini などのAIに貼って使います。
+
+1. [プロンプトのページ](https://github.com/youkiti/PRISMA-AI-Share/blob/main/prompts/prisma_checker_prompt.md)を開き、「Prompt」の枠の中をすべてコピーします。
+2. お使いのAIで新しいチャットを開き、コピーしたプロンプトを貼って送ります。
+3. 次のメッセージの1行目に `TARGET: main` と書き、続けて論文の全文を貼ります。PDFを添付できるAIなら、添付でも構いません。
+4. PRISMA 2020 の項目ごとに、yes / no の判定と短い理由が表で返ります。
+
+抄録は別に調べます。1行目を `TARGET: abstract` に替えて、抄録だけを貼ってください。
+
+判定は参考です。必ず人が確かめてください。未発表の原稿は、お使いのAIのデータの扱いを確かめてから貼ってください。
 
 ## お知らせ
 
