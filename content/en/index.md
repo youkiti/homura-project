@@ -20,7 +20,7 @@ Every stage of a systematic review (search design, screening, data extraction) n
   <li>
     <strong>2. Measure performance</strong>
     <p>We build a benchmark from records of past systematic reviews and measure how the tools perform.</p>
-    <p><a href="sr-data/">Call for systematic review data</a></p>
+    <p><a href="sr-data/">Call for systematic review data</a>, <a href="#papers">Papers</a></p>
   </li>
   <li>
     <strong>3. Test with reviewers</strong>
@@ -81,8 +81,28 @@ Check the abstract separately. Write `TARGET: abstract` on the first line and pa
 
 Treat every decision as a suggestion and verify it yourself. Before you paste an unpublished manuscript, check how your AI assistant handles your data.
 
+<h2 id="papers">Papers</h2>
+
+### Can AI be the second reviewer? (preprint, not peer reviewed)
+
+[Large language models as the second reviewer for de novo systematic reviews](https://doi.org/10.21203/rs.3.rs-12162537/v1) (Research Square, posted 23 December 2026)
+
+We tested replacing the second human reviewer with AI in title and abstract screening.
+
+- In 10 reviews with real decisions from two human reviewers, one human plus AI found all 335 included reports that both humans had judged. The two humans found 314. However, one human plus AI sent 2.3 times as many records to full-text assessment.
+- In simulations with 61 reviews, 60 reached the 95% sensitivity target if human and AI errors were independent, and 57 did if the errors were correlated. The criterion we set in advance was at least 59.
+
+Prospective studies still need to test this approach in real reviews.
+
+### Papers on the tools
+
+- [TiAb Review Plugin: A Browser-Based Tool for AI-Assisted Study Selection in Systematic Reviews](https://doi.org/10.48550/arXiv.2604.08602) (arXiv, not peer reviewed)
+- [SR Data Extraction Plugin: A Browser-Based Tool for AI-Assisted Data Extraction with Source Highlighting and Human Verification in Systematic Reviews](https://doi.org/10.48550/arXiv.2612.27714) (arXiv, not peer reviewed)
+- [Large language models for automated PRISMA 2020 adherence checking](https://doi.org/10.1016/j.ijmedinf.2026.106561) (International Journal of Medical Informatics)
+
 ## News
 
+- 2026-12-23: [Our paper on AI as the second reviewer is available as a preprint](https://doi.org/10.21203/rs.3.rs-12162537/v1)
 - 2026-12-18: [Recruitment for the pilot RCT has closed](pilot-rct/)
 - 2026-12-17: [Our paper on SR Data Extraction is available on arXiv](https://doi.org/10.48550/arXiv.2612.27714)
 - 2026-12-16: Recruitment for the pilot RCT opened

@@ -20,7 +20,7 @@ lang: ja
   <li>
     <strong>2. 性能を測る</strong>
     <p>過去のSRの記録からベンチマークを作り、ツールの性能を測ります。</p>
-    <p><a href="sr-data/">SRデータの買い取り</a></p>
+    <p><a href="sr-data/">SRデータの買い取り</a>、<a href="#papers">論文</a></p>
   </li>
   <li>
     <strong>3. 人が使って確かめる</strong>
@@ -81,8 +81,28 @@ ChatGPT の GPTs 版は終了しました。いまは、公開しているプロ
 
 判定は参考です。必ず人が確かめてください。未発表の原稿は、お使いのAIのデータの扱いを確かめてから貼ってください。
 
+<h2 id="papers">論文</h2>
+
+### AIは2人目のレビュアーになれるか（査読前の論文）
+
+[Large language models as the second reviewer for de novo systematic reviews](https://doi.org/10.21203/rs.3.rs-12162537/v1)（Research Square、2026年12月23日公開）
+
+タイトル・抄録スクリーニングで、2人目のレビュアーをAIに替える方法を検証しました。
+
+- 実際に2名が判定した10件のレビューのデータでは、組み入れられた報告のうち2名とも判定していた335報を、1名とAIの組み合わせはすべて拾いました。2名では314報でした。一方、全文の確認に進む件数は2.3倍に増えました。
+- 61件のレビューでのシミュレーションでは、目標の感度95%に届いたのは、人とAIの誤りが互いに独立なら60件、似た誤りをするなら57件でした。事前に決めた基準は59件以上です。
+
+実際のレビューで使えるかは、これから前向きの研究で確かめる必要があります。
+
+### ツールの論文
+
+- [TiAb Review Plugin: A Browser-Based Tool for AI-Assisted Study Selection in Systematic Reviews](https://doi.org/10.48550/arXiv.2604.08602)（arXiv、査読前）
+- [SR Data Extraction Plugin: A Browser-Based Tool for AI-Assisted Data Extraction with Source Highlighting and Human Verification in Systematic Reviews](https://doi.org/10.48550/arXiv.2612.27714)（arXiv、査読前）
+- [Large language models for automated PRISMA 2020 adherence checking](https://doi.org/10.1016/j.ijmedinf.2026.106561)（International Journal of Medical Informatics）
+
 ## お知らせ
 
+- 2026-12-23　[AIを2人目のレビュアーにする方法を検証した論文を、プレプリントで公開しました](https://doi.org/10.21203/rs.3.rs-12162537/v1)
 - 2026-12-18　[パイロットRCTの研究参加者の応募を締め切りました](pilot-rct/)
 - 2026-12-17　[SR Data Extraction の論文を arXiv で公開しました](https://doi.org/10.48550/arXiv.2612.27714)
 - 2026-12-16　パイロットRCTの研究参加者の募集を始めました
