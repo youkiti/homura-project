@@ -100,7 +100,7 @@ ChatGPT の GPTs 版は終了しました。いまは、公開しているプロ
 - [SR Data Extraction Plugin: A Browser-Based Tool for AI-Assisted Data Extraction with Source Highlighting and Human Verification in Systematic Reviews](https://doi.org/10.48550/arXiv.2612.27714)（arXiv、査読前）
 - [Large language models for automated PRISMA 2020 adherence checking](https://doi.org/10.1016/j.ijmedinf.2026.106561)（International Journal of Medical Informatics）
 
-## お知らせ
+<h2 id="news">お知らせ</h2>
 
 - 2026-12-23　[AIを2人目のレビュアーにする方法を検証した論文を、プレプリントで公開しました](https://doi.org/10.21203/rs.3.rs-12162537/v1)
 - 2026-12-18　[パイロットRCTの研究参加者の応募を締め切りました](pilot-rct/)
