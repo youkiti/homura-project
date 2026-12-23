@@ -100,7 +100,7 @@ Prospective studies still need to test this approach in real reviews.
 - [SR Data Extraction Plugin: A Browser-Based Tool for AI-Assisted Data Extraction with Source Highlighting and Human Verification in Systematic Reviews](https://doi.org/10.48550/arXiv.2612.27714) (arXiv, not peer reviewed)
 - [Large language models for automated PRISMA 2020 adherence checking](https://doi.org/10.1016/j.ijmedinf.2026.106561) (International Journal of Medical Informatics)
 
-## News
+<h2 id="news">News</h2>
 
 - 2026-12-23: [Our paper on AI as the second reviewer is available as a preprint](https://doi.org/10.21203/rs.3.rs-12162537/v1)
 - 2026-12-18: [Recruitment for the pilot RCT has closed](pilot-rct/)

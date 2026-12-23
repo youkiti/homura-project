@@ -48,6 +48,8 @@ const description = isPilot
           <a href={home} aria-current={isHome ? 'page' : undefined}>{english ? 'Home' : 'トップ'}</a>
           <a href={call} aria-current={isCall ? 'page' : undefined}>{english ? 'Call for SR data' : 'SRデータの募集'}</a>
           <a href={pilot} aria-current={isPilot ? 'page' : undefined}>{english ? 'Pilot RCT' : 'パイロットRCT'}</a>
+          <a href={`${home}#papers`}>{english ? 'Papers' : '論文'}</a>
+          <a href={`${home}#news`}>{english ? 'News' : 'お知らせ'}</a>
         </nav>
         <a class="language-switch" href={english ? jaUrl : enUrl} lang={english ? 'ja' : 'en'} hreflang={english ? 'ja' : 'en'}>{english ? '日本語' : 'English'}</a>
       </div>
