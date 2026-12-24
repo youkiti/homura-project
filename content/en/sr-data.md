@@ -16,12 +16,15 @@ To build a dataset for evaluating systematic review support tools, the HOMURA pr
 ## Summary
 
 - Payment: JPY 15,000 per review, for reviews with all five files listed below
-- Cap: 100 reviews in total
-- Selection: applications are accepted in the order received until the cap is reached. An application for several reviews counts each review in that order. The call closes when the cap is reached
+- Providing data without payment: you can also provide data without receiving payment. Choose "無償" (no payment) in the application form. The other contract terms are the same
+- Cap: we buy up to 100 reviews in total. Reviews provided without payment do not count toward this cap
+- Selection: paid applications are accepted in the order received until the cap is reached. An application for several reviews counts each review in that order. Paid applications close when the cap is reached. Applications without payment remain open after that
 - Members of the project team are treated the same as other applicants and receive no priority
 - Contracting party: Tokai National Higher Education and Research System (Nagoya University). No seal or signature is needed
 
-[Application form (Japanese)]({{FORM_URL}}) | [Contract, 10 November 2026 version (Japanese)](../../sr-data/contract/2026-11-10/)
+[Application form (Japanese)]({{FORM_URL}}) | [Contract, 24 December 2026 version (Japanese)](../../sr-data/contract/2026-12-24/)
+
+The [10 November 2026 version (Japanese)](../../sr-data/contract/2026-11-10/) applies to applications submitted before the revision on 24 December 2026.
 
 ## Eligible reviews
 
@@ -50,7 +53,7 @@ Files should be CSV or Excel. Remove abstracts, controlled vocabulary (MeSH, Emt
 2. We email a purchase order. The contract is formed at this point
 3. Upload the files within four weeks of the purchase order
 4. We check the files within 10 days
-5. Sign the delivery note and invoice we prepare. Payment is made within 60 days of receiving the invoice
+5. For paid applications, sign the delivery note and invoice we prepare. Payment is made within 60 days of receiving the invoice
 
 ## Use and release of the data
 
